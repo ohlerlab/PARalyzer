@@ -1,6 +1,8 @@
 # PARalyzer
 Peak finder for protein-RNA interaction sites from PAR-CLIP data, using crosslink-induced nucleotide substitutions to map binding at single-nucleotide resolution.
 
+This repository is a mirror of PARalyzer v1.5, previously distributed at https://ohlerlab.mdc-berlin.de/software/PARalyzer_85/.
+
 ## Download
 
 The original download files are available under [Releases](https://github.com/ohlerlab/PARalyzer/releases):
