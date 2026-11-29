@@ -1,6 +1,17 @@
 # PARalyzer
 Peak finder for protein-RNA interaction sites from PAR-CLIP data, using crosslink-induced nucleotide substitutions to map binding at single-nucleotide resolution.
 
+## Download
+
+The original download files are available under [Releases](https://github.com/ohlerlab/PARalyzer/releases):
+
+- `PARalyzer_v1_5.tar.gz`: current version (also parses SAM/BAM files); contains the same files as this repository
+- `PARalyzer_v1_1_executable.tgz` and `PARalyzer_v1_1_source.tgz`: previous version (legacy)
+- `hg19.Repeat.bedclass.tar` and `mm9.Repeat.bedclass.tar`: repeat filter files for human (hg19) and mouse (mm9), for use with the `FILTER_FILE` option described below
+
+## Documentation
+
+```text
 PARalyzer v1.5
 ****************************************************************
 IMPORTANT
@@ -213,4 +224,20 @@ miRNAs = all miRNA names that matched with the given seed-match
 FilterType = if a FILTER_FILE parameter was used, it lists the #flag# text if it overlapped a region within that file; if it did not map to any FILTER_FILE locations, an 'NA' is reported
 
 ****************************************************************
+```
 
+## Downstream motif analysis
+
+Evidence-ranked motif analysis of PARalyzer interaction sites can be performed with cERMIT v1.1 (sequence-specific RBPs) or mEAT v1.0 (Argonaute PAR-CLIP), available [here](https://ohlerlab.mdc-berlin.de/software/PAR-CLIP_motif_analysis_tool_87/).
+
+## Citation
+
+Corcoran DL, Georgiev S, Mukherjee N, Gottwein E, Skalsky RL, Keene JD, Ohler U. PARalyzer: definition of RNA binding sites from PAR-CLIP short-read sequence data. *Genome Biology* 12, R79 (2011). https://doi.org/10.1186/gb-2011-12-8-r79
+
+## License
+
+PARalyzer is provided for academic use only. For other uses, please contact [Uwe Ohler](mailto:uwe.ohler@mdc-berlin.de).
+
+## Contact
+
+Uwe Ohler, Max Delbrück Center for Molecular Medicine (MDC), Berlin
