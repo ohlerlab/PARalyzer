@@ -1,0 +1,104 @@
+# Comments are allowed and are indicated with the pound (aka octothorpe) symbol
+coding:
+  aligned:
+    show     : true
+    priority : 13
+
+3'utr:
+  aligned:
+    show     : true
+    priority : 12
+
+  downstream:
+    show     : false
+    region   : 1000
+
+5'utr:
+  aligned:
+    show     : true
+    priority : 11
+
+  upstream:
+    show     : false
+    region   : 1000
+
+tss:
+  aligned:
+    show     : false
+    priority : 1
+
+
+tes:
+  aligned:
+    show     : false
+    priority : 1
+
+ 
+intron:
+  aligned:
+    show     : true
+    priority : 7
+
+lincRNA:
+  aligned:
+    show     : false
+    priority : 6
+
+piRNA:
+  aligned:
+    show     : false
+    priority : 5
+
+miRNA:
+  aligned:
+    show     : true
+    priority : 8
+
+rRNA:
+  aligned:
+    show     : false
+    priority : 40
+
+snoRNA:
+  aligned:
+    show     : false
+    priority : 34
+
+snRNA:
+  aligned:
+    show     : false
+    priority : 33
+
+miscRNA:
+  aligned:
+    show     : false
+    priority : 19
+
+Mt rRNA:
+  aligned:
+    show     : false
+    priority : 22
+
+
+Mt tRNA:
+  aligned:
+    show     : false
+    priority : 21
+
+
+tRNA:
+  aligned:
+    show     : false
+    priority : 30
+
+
+repeat:
+  aligned:
+    show     : true
+    priority : 29
+
+
+gene name:
+
+trailing annotation:
+
