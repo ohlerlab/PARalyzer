@@ -236,9 +236,14 @@ Evidence-ranked motif analysis of PARalyzer interaction sites can be performed w
 
 Corcoran DL, Georgiev S, Mukherjee N, Gottwein E, Skalsky RL, Keene JD, Ohler U. PARalyzer: definition of RNA binding sites from PAR-CLIP short-read sequence data. *Genome Biology* 12, R79 (2011). https://doi.org/10.1186/gb-2011-12-8-r79
 
-## License
+## de.NBI Service
 
-PARalyzer is provided for academic use only. For other uses, please contact [Uwe Ohler](mailto:uwe.ohler@mdc-berlin.de).
+<img src="img/denbi-logo-color.svg" alt="de.NBI logo" width="300">
+
+This is an approved de.NBI service.
+
+### License
+GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
 
 ## Contact
 
